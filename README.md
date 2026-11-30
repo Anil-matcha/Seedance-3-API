@@ -4,6 +4,9 @@
 [![GitHub stars](https://img.shields.io/github/stars/Anil-matcha/Seedance-3-API.svg)](https://github.com/Anil-matcha/Seedance-3-API/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+<p align="center"><a href="https://youtu.be/pAdF_02qUPE"><img src="https://i.ytimg.com/vi/pAdF_02qUPE/maxresdefault.jpg" width="720"></a></p>
+<p align="center"><a href="https://youtu.be/pAdF_02qUPE"><b>▶ Watch: Seedance 3.0 API Free Guide: Seedance 3 Unlimited, How to access it </b></a></p>
+
 Seedance 3.0 API (Seedance 3 API) project for AI video generation through MuAPI, following the simple workflow of [Seedance-2-API](https://github.com/Anil-matcha/Seedance-2-API). Also tracks **Seedance 3.0 Spicy** (uncensored, relaxed-moderation) availability and how to get a **Seedance 3.0 API key**.
 
 > Generate Seedance 3.0 video from text, images, and reference media with one MuAPI key. Create a key at [muapi.ai/access-keys](https://muapi.ai/access-keys) and try the model at [muapi.ai/seedance-3](https://muapi.ai/seedance-3).
