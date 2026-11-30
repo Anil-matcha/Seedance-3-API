@@ -1,34 +1,7 @@
-# Python
+.env
+.venv/
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-.Python
-server/.venv/
-backend/.venv/
-.venv/
-env/
-venv/
-*.db
-*.sqlite3
-
-# Node / Next.js
-client/node_modules/
-client/.next/
-client/out/
-frontend/node_modules/
-frontend/.next/
-frontend/out/
-node_modules/
-.next/
-out/
-.DS_Store
-*.log
-npm-debug.log*
-
-# Environment
-.env
-.env.local
-.env*.local
-.claude/
+dist/
+build/
 *.egg-info/
