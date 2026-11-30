@@ -20,7 +20,10 @@ Seedance 3.0 API (Seedance 3 API) project for AI video generation through MuAPI,
 - [awesome-seedance-2.5-api-prompts](https://github.com/Anil-matcha/awesome-seedance-2.5-api-prompts) — Seedance 2.5 API guide and prompt examples.
 - [awesome-seedance-3-api-prompts](https://github.com/SamurAIGPT/awesome-seedance-3-api-prompts) — Seedance 3 prompt library and integration status.
 - [awesome-ai-video-models](https://github.com/Anil-matcha/awesome-ai-video-models) — Video model and API comparison hub.
-- [n8n-nodes-seedance2](https://github.com/Anil-matcha/n8n-nodes-seedance2) — Seedance generation nodes for n8n.
+- [seedance-3-mcp](https://github.com/Anil-matcha/seedance-3-mcp) — Seedance 3.0 MCP server for Claude, Cursor and other assistants.
+- [seedance3-comfyui](https://github.com/Anil-matcha/seedance3-comfyui) — Seedance 3.0 ComfyUI custom nodes.
+- [n8n-nodes-seedance3](https://github.com/Anil-matcha/n8n-nodes-seedance3) — Seedance 3.0 n8n node.
+- [n8n-nodes-seedance2](https://github.com/Anil-matcha/n8n-nodes-seedance2) — Seedance 2 nodes for n8n.
 - [seedance-2-mcp](https://github.com/Anil-matcha/seedance-2-mcp) — MCP tools for Seedance 2 generation.
 
 ## 🚀 Seedance 3.0 API (Seedance 3 API)
